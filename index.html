@@ -1,39 +1,33 @@
-<!-- Boiler plate code -->
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EduPath - Learning Platform</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduPath | Learning Platform</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
 
-    <!-- linked the css file -->
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <!-- semantic tag -> tag which helps the developer and give meaning to the webpage -->
-    <!-- we can have same class multiple times but id must be unique -->
     <header>
-
-        <section id="header-left">
-            <!-- h2 -> heading 2 -> bold and big (h1 to h6) -->
-            <div id="header-left-logo">EduPath</div>
+      <div class="wrapper" id="header-wrapper">
+        <section class="header-left-section">
+          <img src="./Icon.svg" alt="" />
+          <h2>EduPath</h2>
         </section>
 
-        <!-- nav -> navigation semantic tag -->
-        <nav class="header-nav">
-            <!-- anchor tag -> takes u or navigate u to other page, whose link is inside href -->
-            <a href="">Home</a>
-            <a href="">Our courses</a>
-            <a href="">Pages</a>
-            <a href="">Mentors</a>
-            <a href="">Resources</a>
+        <nav class="header-center-section">
+          <a href="">Home</a>
+          <a href="">Explore courses</a>
+          <a href="">Learning Path</a>
+          <a href="">About</a>
         </nav>
 
-        <section class="header-right">
-            <button class="header-right-btn">Join Us</button>
+        <section class="header-right-section">
+          <div>Sign in</div>
+          <button>Join for free</button>
         </section>
-
+      </div>
     </header>
-</body>
+
+  </body>
 </html>
